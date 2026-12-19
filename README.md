@@ -2,15 +2,20 @@
 
 **[Browse the atlas online · 在线浏览聚合物结构图集](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/)**
 
-**84 PNG figures · 15 topics · 36 SVG downloads**. Search in Chinese or English, filter by topic, scale and related property, then open a figure to see its description and original file. Use ← and → within the results and Esc to close.
+**104 PNG figures · 17 topics · 56 SVG downloads · 8 interactive animations**. Search in Chinese or English, filter by topic, scale and related property, then open a figure to see its description and original file. Use ← and → within the results and Esc to close.
 
-图集共收录 **15 个主题、84 张 PNG**，其中 36 张另附 [SVG 矢量图](vectors/)。可用中英文名称、关键词或编号检索，按主题、尺度及相关性质筛选。打开大图后可用方向键或在图上左右滑动切图。离线使用时，请下载并解压整个仓库，再打开 [index.html](index.html)。
+图集共收录 **17 个主题、104 张 PNG**，其中 56 张另附 [SVG 矢量图](vectors/)。可用中英文名称、关键词或编号检索，按主题、尺度及相关性质筛选。打开大图后可用方向键或在图上左右滑动切图。离线使用时，请下载并解压整个仓库，再打开 [index.html](index.html)。
 
 ## Updates · 版本更新
 
+- **v1.4** · [离子传输机制](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s16) 新增 12 张图，涵盖溶剂化、迁移与通道。[聚合物降解与回收](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s17) 新增 8 张图，可按「降解与回收」筛选。
 - **v1.3** · [分子链动力学](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s14) 提供 8 个可播放、暂停、拖动和重播的演示。[力学变形与失效](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s15) 用 12 张三阶段图追踪从初始状态到变形及最终结果的变化。
 - **v1.2** · 新增 [共聚物序列](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s11)、[立体化学与构型](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s12)、[嵌段共聚物自组装](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s13)，每组 8 张。下方可直接进入对应主题。
 - **v1.1** · 双语检索、组合筛选、大图浏览和原图下载。列表按需加载 WebP 预览，原有 PNG 文件路径保持不变。
+
+| [Reptation](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s14) | [Crack bridging](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s15) | [Solvent-separated ion pair](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s16) | [Chain-end depolymerization](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s17) |
+|---|---|---|---|
+| [![管道爬行](previews/68.webp)](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s14) | [![裂纹桥联](previews/81.webp)](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s15) | [![溶剂分隔离子对](previews/87.webp)](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s16) | [![链端解聚](previews/98.webp)](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s17) |
 
 | [Gradient copolymer](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s11) | [Syndiotactic polymer](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s12) | [Double diamond](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s13) | [Polymersome](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s13) |
 |---|---|---|---|
@@ -39,6 +44,8 @@
 | 57–64 | [嵌段共聚物自组装](13_嵌段共聚物自组装_Block_self_assembly/) | [Block copolymer assembly](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s13) |
 | 65–72 | [分子链动力学](14_分子链动力学_Polymer_dynamics/) | [Polymer dynamics](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s14) |
 | 73–84 | [力学变形与失效](15_力学变形与失效_Mechanical_deformation_and_failure/) | [Mechanical deformation and failure](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s15) |
+| 85–96 | [离子传输机制](16_离子传输机制_Ion_transport_mechanisms/) | [Ion transport mechanisms](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s16) |
+| 97–104 | [聚合物降解与回收](17_聚合物降解与回收_Degradation_and_recycling/) | [Polymer degradation and recycling](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/#s17) |
 
 ## Comparisons · 对照阅读
 
@@ -50,9 +57,11 @@
 - **62–64** · Look for the difference between a micellar core and the aqueous cavity inside a vesicle.
 - **65–72** · Open a motion card and drag the timeline to inspect the trajectory. Use Play, Pause or Replay to control the demonstration. PNG and SVG downloads show a representative frame.
 - **75 and 76** · Look for new chain ends in scission and an intact strand in pullout. Compare the fibrils of a craze in 77 with the open crack in 80.
+- **85–88** · Look at the space between cations and anions. A contact pair has no intervening solvent. In the solvent-separated example each ion keeps its own shell.
+- **97 and 98** · Compare internal fragmentation with sequential monomer release. In 102 and 103, compare a receding surface with changes inside the specimen.
 
 ## Scope · 使用说明
 
-Figures 01–40 and 62–64 are AI-generated illustrations. Figures 41–56 and 65–84 are programmatically drawn diagrams. Figures 57–61 are geometric models. Property tags support browsing. Motion uses illustrative trajectories and normalized time. No measured properties or common length scale are implied.
+Figures 01–40 and 62–64 are AI-generated illustrations. Figures 41–56 and 65–104 are programmatically drawn diagrams. Figures 57–61 are geometric models. Property tags support browsing. Motion uses illustrative trajectories and normalized time. No measured properties or common length scale are implied.
 
-01–40 和 62–64 为 AI 概念示意图，41–56 和 65–84 为程序绘制的结构图，57–61 为几何模型。图中颜色和比例随主题而异，性质标签仅供检索。动画为机理示意，时间、轨迹和长度均不用于定量分析。双 Gyroid 图为定性示意，配位图展示示例构型。用于论文前请核对具体体系的几何与连接关系。
+01–40 和 62–64 为 AI 概念示意图，41–56 和 65–104 为程序绘制的结构图，57–61 为几何模型。图中颜色和比例随主题而异，性质标签仅供检索。动画为机理示意，时间、轨迹和长度均不用于定量分析。双 Gyroid 图为定性示意，配位图展示示例构型。用于论文前请核对具体体系的几何与连接关系。

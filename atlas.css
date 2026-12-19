@@ -111,8 +111,6 @@ h2{font-size:26px;line-height:1.2;letter-spacing:-.5px}
 }
 @media(max-width:350px){#cards{grid-template-columns:1fr}.github .ic{display:none}}
 
-nav a[data-topic="0"]{order:-2}
-nav a:has(small){order:-1}
 nav a[data-topic="1"]{border-top:1px solid var(--line);margin-top:4px}
 .motionTag{position:absolute;top:9px;left:10px;background:#e2f4ef;color:#06665b;font-weight:600;font-size:12px;line-height:1.4;padding:3px 8px;border-radius:6px;z-index:1}
 .picture{grid-template-columns:minmax(0,1fr)}

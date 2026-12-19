@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1600" viewBox="0 0 1000 800" role="img" aria-label="Segmental motion-assisted transport">
+<rect x="0" y="0" width="1000" height="800" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<g transform="translate(176 311)" opacity="1">
+<rect x="-139" y="-222" width="278" height="444" rx="28" fill="#f2f6fc" stroke="none" stroke-width="0"/>
+<text x="0" y="-244" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#506887">01</text>
+<polyline points="-103,160 -84,105 -93,36 -93,-47 -89,-128 0,-165 83,-121 92,-43 92,40 67,122 93,169" stroke="#00877d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-93,36 -49,0" stroke="#506887" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 9"/>
+<ellipse cx="-93" cy="36" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<polyline points="-93,-47 -49,0" stroke="#506887" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 9"/>
+<ellipse cx="-93" cy="-47" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<ellipse cx="92" cy="-43" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<ellipse cx="92" cy="40" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<ellipse cx="-49" cy="0" rx="29" ry="29" fill="#155ac9" stroke="none" stroke-width="0"/>
+<polyline points="-62,0 -35.9,0" stroke="#fff" stroke-width="3.915" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-49,-13 -49,13.1" stroke="#fff" stroke-width="3.915" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="0" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#112951">Bound</text>
+<polyline points="145,0 170.1,0" stroke="#df7417" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="180,0 162.8,8.5 162.8,-8.5" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#df7417"/>
+</g>
+<g transform="translate(500 311)" opacity="1">
+<rect x="-139" y="-222" width="278" height="444" rx="28" fill="#f2f6fc" stroke="none" stroke-width="0"/>
+<text x="0" y="-244" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#506887">02</text>
+<polyline points="-103,160 -84,105 -43,36 -43,-47 -89,-128 0,-165 83,-121 40,-43 40,40 67,122 93,169" stroke="#00877d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-43,36 0,0" stroke="#506887" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 9"/>
+<ellipse cx="-43" cy="36" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<polyline points="-43,-47 0,0" stroke="#506887" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 9"/>
+<ellipse cx="-43" cy="-47" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<polyline points="40,-43 0,0" stroke="#506887" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 9"/>
+<ellipse cx="40" cy="-43" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<polyline points="40,40 0,0" stroke="#506887" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 9"/>
+<ellipse cx="40" cy="40" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<ellipse cx="0" cy="0" rx="29" ry="29" fill="#155ac9" stroke="none" stroke-width="0"/>
+<polyline points="-13,0 13.1,0" stroke="#fff" stroke-width="3.915" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="0,-13 0,13.1" stroke="#fff" stroke-width="3.915" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="0" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#112951">Rearranged</text>
+<polyline points="145,0 170.1,0" stroke="#df7417" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="180,0 162.8,8.5 162.8,-8.5" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#df7417"/>
+</g>
+<g transform="translate(824 311)" opacity="1">
+<rect x="-139" y="-222" width="278" height="444" rx="28" fill="#f2f6fc" stroke="none" stroke-width="0"/>
+<text x="0" y="-244" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#506887">03</text>
+<polyline points="-103,160 -84,105 -76,36 -76,-47 -89,-128 0,-165 83,-121 82,-43 82,40 67,122 93,169" stroke="#00877d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<ellipse cx="-76" cy="36" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<ellipse cx="-76" cy="-47" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<polyline points="82,-43 40,0" stroke="#506887" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 9"/>
+<ellipse cx="82" cy="-43" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<polyline points="82,40 40,0" stroke="#506887" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 9"/>
+<ellipse cx="82" cy="40" rx="15" ry="15" fill="#fff" stroke="#00877d" stroke-width="7"/>
+<ellipse cx="40" cy="0" rx="29" ry="29" fill="#155ac9" stroke="none" stroke-width="0"/>
+<polyline points="27,0 53.1,0" stroke="#fff" stroke-width="3.915" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="40,-13 40,13.1" stroke="#fff" stroke-width="3.915" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="0" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#112951">Transferred</text>
+</g>
+<text x="500" y="740.2" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="44" fill="#112951">Segmental motion-assisted transport</text>
+</svg>

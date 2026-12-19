@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1600" viewBox="0 0 1000 800" role="img" aria-label="Oxidative degradation">
+<rect x="0" y="0" width="1000" height="800" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="500" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#506887">Oxygen addition</text>
+<text x="254" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="58" fill="#155ac9">P•  +  O</text>
+<text x="358" y="247.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="39" fill="#155ac9">2</text>
+<polyline points="452,218 558.3,218" stroke="#00877d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="575,218 546,232.4 546,203.6" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#00877d"/>
+<text x="730" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="58" fill="#df7417">POO•</text>
+<polyline points="114,313 886,313" stroke="#c6d8f2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="500" y="396" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#506887">Hydrogen abstraction</text>
+<text x="237" y="505.9" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="49" fill="#112951">POO• + P–H</text>
+<polyline points="424,489 521.1,489" stroke="#00877d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="536,489 510.2,501.8 510.2,476.2" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#00877d"/>
+<text x="752" y="505.9" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="49" fill="#155ac9">POOH + P•</text>
+<text x="500" y="641" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="32" fill="#506887">P = polymer residue     /     • = radical site</text>
+<text x="500" y="742.3" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="50" fill="#112951">Oxidative degradation</text>
+</svg>

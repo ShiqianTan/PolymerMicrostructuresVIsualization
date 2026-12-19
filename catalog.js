@@ -59,6 +59,14 @@ const atlas = {
     [
       "力学变形与失效",
       "Deformation and failure"
+    ],
+    [
+      "离子传输机制",
+      "Ion transport mechanisms"
+    ],
+    [
+      "聚合物降解与回收",
+      "Degradation and recycling"
     ]
   ],
   "items": [
@@ -1781,6 +1789,426 @@ const atlas = {
       "aliases": "dynamic bonds reversible bonds 愈合 动态键",
       "image": "15_力学变形与失效_Mechanical_deformation_and_failure/84_自修复_Self_healing.png",
       "svg": "vectors/84_Self_healing.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 85,
+      "topic": 16,
+      "name": [
+        "自由离子",
+        "Free ions"
+      ],
+      "note": [
+        "蓝色阳离子和橙色阴离子分别被溶剂包围，未形成离子对。浅绿色小球表示溶剂。",
+        "Blue cations and orange anions are independently solvated and unpaired. Small pale teal beads represent solvent."
+      ],
+      "scale": "a",
+      "prop": "ie",
+      "aliases": "free dissociated ions 解离 离解 溶剂化",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/85_自由离子_Free_ions.png",
+      "svg": "vectors/85_Free_ions.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 86,
+      "topic": 16,
+      "name": [
+        "接触离子对",
+        "Contact ion pair"
+      ],
+      "note": [
+        "阳离子与阴离子直接接触，二者之间没有溶剂分子。周围仍可有溶剂配位。",
+        "Cation and anion touch directly with no solvent between them. Solvent can still coordinate around the pair."
+      ],
+      "scale": "a",
+      "prop": "ie",
+      "aliases": "CIP contact ion pairing 接触型离子对",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/86_接触离子对_Contact_ion_pair.png",
+      "svg": "vectors/86_Contact_ion_pair.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 87,
+      "topic": 16,
+      "name": [
+        "溶剂分隔离子对",
+        "Solvent-separated ion pair"
+      ],
+      "note": [
+        "两个离子仍相关联，但各自的溶剂化层将它们隔开。与 86 对比观察离子之间的溶剂。",
+        "The ions remain associated but their solvation shells keep them apart. Compare the solvent between the ions with figure 86."
+      ],
+      "scale": "a",
+      "prop": "ie",
+      "aliases": "SSIP solvent separated pairs 溶剂分离 溶剂隔离",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/87_溶剂分隔离子对_Solvent_separated_ion_pair.png",
+      "svg": "vectors/87_Solvent_separated_ion_pair.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 88,
+      "topic": 16,
+      "name": [
+        "离子聚集体",
+        "Ionic aggregates"
+      ],
+      "note": [
+        "多个阳离子和阴离子相互接触形成聚集体。图中的计量比和排列仅为示例。",
+        "Several cations and anions form a contact cluster. Stoichiometry and geometry are illustrative."
+      ],
+      "scale": "a",
+      "prop": "ie",
+      "aliases": "AGG ionic cluster 离子团簇",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/88_离子聚集体_Ionic_aggregates.png",
+      "svg": "vectors/88_Ionic_aggregates.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 89,
+      "topic": 16,
+      "name": [
+        "链内跳跃",
+        "Intrachain hopping"
+      ],
+      "note": [
+        "同一个阳离子在一条链上的配位位点间转移。虚线圆表示先前的位置。",
+        "One cation moves between coordination sites on the same chain. The dashed circle marks its earlier position."
+      ],
+      "scale": "c",
+      "prop": "ie",
+      "aliases": "intra-chain hopping 链内迁移",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/89_链内跳跃_Intrachain_hopping.png",
+      "svg": "vectors/89_Intrachain_hopping.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 90,
+      "topic": 16,
+      "name": [
+        "链间跳跃",
+        "Interchain hopping"
+      ],
+      "note": [
+        "阳离子由蓝色链转移到绿色链的配位位点。虚线圆标记起点。",
+        "A cation transfers from a site on the blue chain to one on the teal chain. The dashed circle marks the starting point."
+      ],
+      "scale": "n",
+      "prop": "ie",
+      "aliases": "inter-chain transfer 链间迁移",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/90_链间跳跃_Interchain_hopping.png",
+      "svg": "vectors/90_Interchain_hopping.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 91,
+      "topic": 16,
+      "name": [
+        "载体迁移",
+        "Vehicular transport"
+      ],
+      "note": [
+        "蓝色阳离子随溶剂化壳层共同迁移。左侧淡色图案表示同一复合体较早的位置。",
+        "A cation travels with its solvation shell. The faded complex on the left marks the earlier position of the same carrier."
+      ],
+      "scale": "a",
+      "prop": "ie",
+      "aliases": "vehicle mechanism carrier diffusion 载体机制 载体扩散",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/91_载体迁移_Vehicular_transport.png",
+      "svg": "vectors/91_Vehicular_transport.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 92,
+      "topic": 16,
+      "name": [
+        "链段运动辅助传输",
+        "Segmental motion-assisted transport"
+      ],
+      "note": [
+        "从左向右看，链段重排改变配位环境，使阳离子从原位点转移到邻近位点。",
+        "From left to right, segmental rearrangement changes the coordination environment and enables transfer to a nearby site."
+      ],
+      "scale": "n",
+      "prop": "iet",
+      "aliases": "polymer assisted segmental transport 链段耦合 链段辅助",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/92_链段运动辅助传输_Segmental_motion_assisted_transport.png",
+      "svg": "vectors/92_Segmental_motion_assisted_transport.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 93,
+      "topic": 16,
+      "name": [
+        "离子富集区",
+        "Ion-rich domains"
+      ],
+      "note": [
+        "浅绿色微区中的离子比基体更密集。富集区本身不保证存在贯通通道。",
+        "Pale teal domains contain more ions than the surrounding matrix. Enrichment alone does not guarantee a spanning path."
+      ],
+      "scale": "n",
+      "prop": "ie",
+      "aliases": "ion-rich phase segregation 离子富集相 离子微区",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/93_离子富集区_Ion_rich_domains.png",
+      "svg": "vectors/93_Ion_rich_domains.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 94,
+      "topic": 16,
+      "name": [
+        "电双层",
+        "Electrical double layer"
+      ],
+      "note": [
+        "负电极附近富集阳离子。图示紧密层以及向体相逐渐过渡的扩散层，未按浓度定量绘制。",
+        "Counterions accumulate near a negative electrode. The compact and diffuse layers are schematic, with bulk solution at the right."
+      ],
+      "scale": "n",
+      "prop": "ie",
+      "aliases": "EDL electric double layer Stern diffuse 电极界面 双电层 斯特恩层",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/94_电双层_Electrical_double_layer.png",
+      "svg": "vectors/94_Electrical_double_layer.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 95,
+      "topic": 16,
+      "name": [
+        "曲折传输路径",
+        "Tortuous transport pathways"
+      ],
+      "note": [
+        "绿色路径绕开灰色阻挡相。橙色虚线表示两端之间的直线距离，用于对照路径长度。",
+        "A teal path winds around gray obstacles. The orange dashed line marks the straight separation between the endpoints."
+      ],
+      "scale": "x",
+      "prop": "ie",
+      "aliases": "tortuosity 曲折度 迂曲度",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/95_曲折传输路径_Tortuous_transport_pathways.png",
+      "svg": "vectors/95_Tortuous_transport_pathways.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 96,
+      "topic": 16,
+      "name": [
+        "双连续离子通道",
+        "Bicontinuous ionic channels"
+      ],
+      "note": [
+        "青绿色离子相和浅蓝色聚合物相在三维空间中各自贯通。此图是二维投影，部分聚合物区域通过图面外的路径相连。",
+        "The ionic phase (teal) and polymer phase (pale blue) each span the material in three dimensions. Some matrix connections lie outside the plane of this projection."
+      ],
+      "scale": "x",
+      "prop": "ie",
+      "aliases": "bicontinuity percolation 双连续相 连通 渗流",
+      "image": "16_离子传输机制_Ion_transport_mechanisms/96_双连续离子通道_Bicontinuous_ionic_channels.png",
+      "svg": "vectors/96_Bicontinuous_ionic_channels.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 97,
+      "topic": 17,
+      "name": [
+        "随机断链",
+        "Random chain scission"
+      ],
+      "note": [
+        "主链在内部不同位置断裂，产生长度不一的短链。对比 98 中从链端逐个释放的单体。",
+        "Breaks at different internal positions give fragments of unequal length. Compare the sequential release of monomer in 98."
+      ],
+      "scale": "c",
+      "prop": "md",
+      "aliases": "random cleavage fragmentation 随机裂解 主链断裂",
+      "image": "17_聚合物降解与回收_Degradation_and_recycling/97_随机断链_Random_chain_scission.png",
+      "svg": "vectors/97_Random_chain_scission.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 98,
+      "topic": 17,
+      "name": [
+        "链端解聚",
+        "Chain-end depolymerization"
+      ],
+      "note": [
+        "在可解聚体系中，活性链端依次释放单体。这里用橙点表示新释放的单体。",
+        "An active end of a depolymerizable polymer releases successive monomers, shown in orange."
+      ],
+      "scale": "c",
+      "prop": "d",
+      "aliases": "unzipping monomer recovery 解拉链 化学回收 单体回收",
+      "image": "17_聚合物降解与回收_Degradation_and_recycling/98_链端解聚_Chain_end_depolymerization.png",
+      "svg": "vectors/98_Chain_end_depolymerization.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 99,
+      "topic": 17,
+      "name": [
+        "水解降解",
+        "Hydrolytic degradation"
+      ],
+      "note": [
+        "以聚酯为例，水解切断主链中的酯键，生成羧酸端基和羟基端基。R 和 R′ 表示其余链段。",
+        "Hydrolysis of a polyester linkage creates carboxylic acid and alcohol ends. R and R′ denote the remaining segments."
+      ],
+      "scale": "a",
+      "prop": "ds",
+      "aliases": "ester hydrolysis polyester 酯键 水解",
+      "image": "17_聚合物降解与回收_Degradation_and_recycling/99_水解降解_Hydrolytic_degradation.png",
+      "svg": "vectors/99_Hydrolytic_degradation.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 100,
+      "topic": 17,
+      "name": [
+        "氧化降解",
+        "Oxidative degradation"
+      ],
+      "note": [
+        "聚合物自由基与氧反应形成过氧自由基，随后可夺氢生成氢过氧化物。其后续分解可能引发断链。",
+        "A polymer radical adds oxygen to form a peroxyl radical. Hydrogen abstraction gives a hydroperoxide whose decomposition can lead to scission."
+      ],
+      "scale": "a",
+      "prop": "dt",
+      "aliases": "oxidation autoxidation radical 氧化 自由基 热氧老化",
+      "image": "17_聚合物降解与回收_Degradation_and_recycling/100_氧化降解_Oxidative_degradation.png",
+      "svg": "vectors/100_Oxidative_degradation.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 101,
+      "topic": 17,
+      "name": [
+        "光降解",
+        "Photodegradation"
+      ],
+      "note": [
+        "以光敏主链键的直接均裂为例，吸光后产生两个自由基链端。实际路径取决于发色团和环境。",
+        "In this direct photolysis example, absorption triggers homolysis of a photosensitive backbone bond, giving two radical ends. Pathways depend on the chromophore and environment."
+      ],
+      "scale": "a",
+      "prop": "do",
+      "aliases": "UV photolysis photoaging 紫外 光老化",
+      "image": "17_聚合物降解与回收_Degradation_and_recycling/101_光降解_Photodegradation.png",
+      "svg": "vectors/101_Photodegradation.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 102,
+      "topic": 17,
+      "name": [
+        "表面侵蚀",
+        "Surface erosion"
+      ],
+      "note": [
+        "示意侵蚀主要集中在外层时，样品边界逐步内移，内部暂时保持完整。虚线表示初始边界。",
+        "When erosion is confined mainly to the exterior, the boundary recedes around a largely intact core. Dashes show the initial outline."
+      ],
+      "scale": "x",
+      "prop": "ds",
+      "aliases": "surface degradation 表层侵蚀 表面降解",
+      "image": "17_聚合物降解与回收_Degradation_and_recycling/102_表面侵蚀_Surface_erosion.png",
+      "svg": "vectors/102_Surface_erosion.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 103,
+      "topic": 17,
+      "name": [
+        "本体侵蚀",
+        "Bulk erosion"
+      ],
+      "note": [
+        "介质进入整个样品后，内部也发生降解。早期外形可保持，随后出现孔隙和碎裂。",
+        "After penetration throughout the specimen, degradation also occurs inside. The outline can persist early, followed by pores and fragmentation."
+      ],
+      "scale": "x",
+      "prop": "ds",
+      "aliases": "bulk degradation 体相侵蚀 整体侵蚀",
+      "image": "17_聚合物降解与回收_Degradation_and_recycling/103_本体侵蚀_Bulk_erosion.png",
+      "svg": "vectors/103_Bulk_erosion.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 104,
+      "topic": 17,
+      "name": [
+        "交联网络降解",
+        "Crosslink degradation"
+      ],
+      "note": [
+        "示例中橙色交联键被选择性切断，蓝色主链得以保留。网络解体后可进一步分离回收链段。",
+        "Selective cleavage of orange crosslinks preserves the blue backbones in this example. The disconnected chains can then be separated for recovery."
+      ],
+      "scale": "n",
+      "prop": "md",
+      "aliases": "network de-crosslinking decrosslinking recycling 脱交联 化学回收 解交联",
+      "image": "17_聚合物降解与回收_Degradation_and_recycling/104_交联网络降解_Crosslink_degradation.png",
+      "svg": "vectors/104_Crosslink_degradation.svg",
       "size": [
         2000,
         1600

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1600" viewBox="0 0 1000 800" role="img" aria-label="Free ions">
+<rect x="0" y="0" width="1000" height="800" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="223" cy="315" rx="175" ry="175" fill="#eff5fc" stroke="none" stroke-width="0"/>
+<ellipse cx="777" cy="315" rx="175" ry="175" fill="#eff5fc" stroke="none" stroke-width="0"/>
+<ellipse cx="330" cy="315" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="322.7" cy="308" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="298.7" cy="390.7" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="291.4" cy="383.7" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="223" cy="422" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="215.7" cy="415" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="147.3" cy="390.7" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="140.1" cy="383.7" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="116" cy="315" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="108.7" cy="308" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="147.3" cy="239.3" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="140.1" cy="232.3" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="223" cy="208" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="215.7" cy="201" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="298.7" cy="239.3" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="291.4" cy="232.3" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="223" cy="315" rx="64" ry="64" fill="#155ac9" stroke="none" stroke-width="0"/>
+<polyline points="194.2,315 251.8,315" stroke="#fff" stroke-width="8.64" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="223,286.2 223,343.8" stroke="#fff" stroke-width="8.64" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<ellipse cx="884" cy="315" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="876.7" cy="308" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="852.7" cy="390.7" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="845.4" cy="383.7" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="777" cy="422" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="769.7" cy="415" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="701.3" cy="390.7" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="694.1" cy="383.7" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="670" cy="315" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="662.7" cy="308" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="701.3" cy="239.3" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="694.1" cy="232.3" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="777" cy="208" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="769.7" cy="201" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="852.7" cy="239.3" rx="28" ry="28" fill="#c5e9e4" stroke="#00877d" stroke-width="3"/>
+<ellipse cx="845.4" cy="232.3" rx="8.1" ry="8.1" fill="#fff" stroke="none" stroke-width="0"/>
+<ellipse cx="777" cy="315" rx="64" ry="64" fill="#df7417" stroke="none" stroke-width="0"/>
+<polyline points="748.2,315 805.8,315" stroke="#fff" stroke-width="8.64" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="500" y="641" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="32" fill="#506887">Independent solvation shells</text>
+<text x="500" y="742.3" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="50" fill="#112951">Free ions</text>
+</svg>

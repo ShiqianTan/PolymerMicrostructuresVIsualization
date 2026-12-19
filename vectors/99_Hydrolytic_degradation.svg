@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1600" viewBox="0 0 1000 800" role="img" aria-label="Hydrolytic degradation">
+<rect x="0" y="0" width="1000" height="800" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="500" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#506887">Ester linkage</text>
+<text x="500" y="239.8" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="66" fill="#155ac9">R–C(=O)–O–R′</text>
+<polyline points="500,293 500,387.3" stroke="#00877d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="500,404 485.6,375 514.4,375" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#00877d"/>
+<text x="580" y="363.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="42" fill="#00877d">+ H</text>
+<text x="624" y="371" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#00877d">2</text>
+<text x="652" y="363.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="42" fill="#00877d">O</text>
+<text x="500" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="58" fill="#112951">R–C(=O)–OH   +   HO–R′</text>
+<text x="500" y="641" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="32" fill="#506887">Carboxylic acid and alcohol end groups</text>
+<text x="500" y="742.3" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="50" fill="#112951">Hydrolytic degradation</text>
+</svg>

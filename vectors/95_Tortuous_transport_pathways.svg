@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1600" viewBox="0 0 1000 800" role="img" aria-label="Tortuous transport pathways">
+<rect x="0" y="0" width="1000" height="800" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="52" y="85" width="896" height="463" rx="27" fill="#eff5fc" stroke="none" stroke-width="0"/>
+<rect x="184" y="85" width="93" height="333" rx="14" fill="#a7b8cd" stroke="none" stroke-width="0"/>
+<rect x="362" y="215" width="93" height="333" rx="14" fill="#a7b8cd" stroke="none" stroke-width="0"/>
+<rect x="540" y="85" width="93" height="333" rx="14" fill="#a7b8cd" stroke="none" stroke-width="0"/>
+<rect x="718" y="215" width="93" height="333" rx="14" fill="#a7b8cd" stroke="none" stroke-width="0"/>
+<polyline points="94,316 908,316" stroke="#df7417" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="12 13"/>
+<polyline points="94,316 140,449 177,477 281,477 321,441 321,184 358,144 460,144 498,177 498,439 533,477 638,477 677,445 677,181 718,144 814,144 848,170 908,316" stroke="#00877d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<ellipse cx="94" cy="316" rx="28" ry="28" fill="#155ac9" stroke="none" stroke-width="0"/>
+<polyline points="81.4,316 106.6,316" stroke="#fff" stroke-width="3.7800000000000002" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="94,303.4 94,328.6" stroke="#fff" stroke-width="3.7800000000000002" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="848,170 900.9,298.8" stroke="#00877d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="908,316 881,292.2 910.5,280.1" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#00877d"/>
+<text x="500" y="641" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="32" fill="#506887">Path length exceeds straight-line distance</text>
+<text x="500" y="742.3" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="50" fill="#112951">Tortuous transport pathways</text>
+</svg>

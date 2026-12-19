@@ -2,7 +2,7 @@
 const $ = selector => document.querySelector(selector);
 const catalog = atlas.items;
 const scales = {a:['局部相互作用','Local interactions'],c:['单链','Single chain'],n:['链间与纳米结构','Interchain & nano'],x:['介观形貌','Mesoscale'],mx:['多尺度','Multiscale']};
-const props = {m:['力学','Mechanics'],t:['热学','Thermal'],i:['传输','Transport'],e:['电学','Electrical'],o:['光学','Optics'],s:['溶液与相容性','Solution & miscibility']};
+const props = {m:['力学','Mechanics'],t:['热学','Thermal'],i:['传输','Transport'],e:['电学','Electrical'],o:['光学','Optics'],s:['溶液与相容性','Solution & miscibility'],d:['降解与回收','Degradation']};
 const category = $('#category'), search = $('#query'), scale = $('#scale'), prop = $('#prop');
 const dlg = $('dialog'), num = n => String(n).padStart(2,'0');
 const icon = id => '<svg class="ic" aria-hidden="true"><use href="#'+id+'"/></svg>';
@@ -15,7 +15,14 @@ try { lang=Number(localStorage.getItem('atlas-language')==='en'); } catch {}
 const tr=(zh,en)=>lang?en:zh;
 const title = id => id ? atlas.topics[id-1][lang] : tr('全部结构','All structures');
 const normalize = value => value.toLowerCase().normalize('NFKC').replace(/[–—−_·.,/\s-]+/g,'');
-const fields = catalog.map(item => normalize([...item.name,...item.note,...atlas.topics[item.topic-1],item.aliases,num(item.id)].join('|')));
+const fields = catalog.map(item => normalize([...item.name,...item.note,...atlas.topics[item.topic-1],item.aliases,...(item.motion?['动画','motion','animation']:[]),num(item.id)].join('|')));
+// Keep short scientific abbreviations from matching inside ordinary words.
+const abbreviations=catalog.map(item=>(item.aliases.match(/\b[A-Z]{2,5}\b/g)||[]).map(normalize));
+const knownAbbreviations=new Set(abbreviations.flat());
+function matches(word,i){
+  if(/^#?\d+$/.test(word))return catalog[i].id===Number(word.replace('#',''));
+  return knownAbbreviations.has(word)?abbreviations[i].includes(word):fields[i].includes(word);
+}
 function options(el,choices,label) {
   const prior=el.value;
   el.setAttribute('aria-label',label);
@@ -35,7 +42,8 @@ function controls(){
   options(prop,props,tr('相关性质','Properties'));
   options(category,Object.fromEntries(atlas.topics.map((t,i)=>[i+1,t])),tr('全部主题','All topics'));
   category.value=selected||'';
-  $('nav').innerHTML=Array.from({length:atlas.topics.length+1},(_,i)=>
+  const ids=atlas.topics.map((_,i)=>i+1);
+  $('nav').innerHTML=[0,...ids.filter(i=>i>=14),...ids.filter(i=>i<14)].map(i=>
     '<a href="#'+(i?'s'+i:'all')+'" data-topic="'+i+'">'+(i?'<i>'+num(i)+'</i>':'<svg class="ic" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>')+
     title(i)+(i>=14?'<small>'+tr('新增','NEW')+'</small>':'')+'</a>').join('');
   $('#timeline').setAttribute('aria-label',tr('动画进度','Animation progress'));
@@ -54,7 +62,7 @@ function render(){
   for (const sel of [category,scale,prop]) sel.classList.toggle('active',!!sel.value);
   const words=search.value.trim().split(/\s+/).map(normalize);
   shown=catalog.filter((it,i)=>(!selected||it.topic===selected)&&(!scale.value||it.scale===scale.value)
-    &&it.prop.includes(prop.value)&&words.every(w=>/^#?\d+$/.test(w)?it.id===Number(w.replace('#','')):fields[i].includes(w)));
+    &&it.prop.includes(prop.value)&&words.every(w=>matches(w,i)));
   $('h1').textContent=title(selected);
   $('#count').textContent=shown.length+tr(' 张',shown.length===1?' figure':' figures');
   $('#clear').hidden=!(search.value||scale.value||prop.value||selected);
