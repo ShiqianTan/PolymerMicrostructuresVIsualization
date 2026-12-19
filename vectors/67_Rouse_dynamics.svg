@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1600" viewBox="0 0 1000 800" role="img" aria-label="Rouse dynamics">
+<rect x="0" y="0" width="1000" height="800" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<polyline points="72,315 928,315" stroke="#c6d8f2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="9 12"/>
+<polyline points="121.4,361.3 158.7,379.7 195,407.1 229.4,430.2 261.8,438.7 292.3,430.2 322,410 352.1,386.6 384,366.1 418.6,349.8 456.2,334.6 496.1,317.7 537.5,299.5 579.6,283.5 621.9,273.2 664.5,268.2 707.7,262.9 751.8,249.3 796.6,222.5 841.5,185.4 885.1,148.5 926.3,125.3" stroke="#155ac9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<ellipse cx="121.4" cy="361.3" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="117.1" cy="356.2" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="158.7" cy="379.7" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="154.4" cy="374.5" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="195" cy="407.1" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="190.6" cy="401.9" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="229.4" cy="430.2" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="225.1" cy="425.1" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="261.8" cy="438.7" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="257.5" cy="433.6" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="292.3" cy="430.2" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="288" cy="425.1" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="322" cy="410" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="317.7" cy="404.9" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="352.1" cy="386.6" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="347.8" cy="381.4" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="384" cy="366.1" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="379.7" cy="361" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="418.6" cy="349.8" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="414.3" cy="344.6" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="456.2" cy="334.6" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="451.9" cy="329.4" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="496.1" cy="317.7" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="491.8" cy="312.6" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="537.5" cy="299.5" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="533.2" cy="294.3" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="579.6" cy="283.5" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="575.3" cy="278.3" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="621.9" cy="273.2" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="617.6" cy="268.1" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="664.5" cy="268.2" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="660.1" cy="263.1" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="707.7" cy="262.9" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="703.3" cy="257.8" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="751.8" cy="249.3" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="747.5" cy="244.2" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="796.6" cy="222.5" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="792.3" cy="217.4" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="841.5" cy="185.4" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="837.1" cy="180.3" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="885.1" cy="148.5" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="880.8" cy="143.3" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<ellipse cx="926.3" cy="125.3" rx="16" ry="16" fill="#155ac9" stroke="#fff" stroke-width="2"/>
+<g transform="translate(0 0)" opacity="0.24">
+<ellipse cx="922" cy="120.2" rx="5" ry="5" fill="#fff" stroke="none" stroke-width="0"/>
+</g>
+<polyline points="121.4,391.3 121.4,427.9" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="121.4,437.8 112.9,420.6 129.9,420.6" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#00877d"/>
+<polyline points="292.3,460.2 292.3,493.1" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="292.3,503.1 283.8,485.9 300.9,485.9" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#00877d"/>
+<polyline points="456.2,364.6 456.2,389.5" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="456.2,399.5 447.7,382.3 464.7,382.3" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#00877d"/>
+<polyline points="664.5,238.2 664.5,206.6" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="664.5,196.7 673,213.9 655.9,213.9" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#00877d"/>
+<polyline points="885.1,118.5 885.1,82.2" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="885.1,72.2 893.6,89.4 876.5,89.4" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#00877d"/>
+<text x="500" y="641" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="32" fill="#506887">Unentangled chain  /  superposed internal modes</text>
+<text x="500" y="742.3" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="50" fill="#112951">Rouse dynamics</text>
+</svg>

@@ -6,7 +6,10 @@ const props = {m:['力学','Mechanics'],t:['热学','Thermal'],i:['传输','Tran
 const category = $('#category'), search = $('#query'), scale = $('#scale'), prop = $('#prop');
 const dlg = $('dialog'), num = n => String(n).padStart(2,'0');
 const icon = id => '<svg class="ic" aria-hidden="true"><use href="#'+id+'"/></svg>';
-const fragment = () => Number(location.hash.match(/^#s([1-9]|1[0-3])$/)?.[1] || 0);
+const fragment = () => {
+  const id=Number(location.hash.match(/^#s([1-9]\d*)$/)?.[1] || 0);
+  return id<=atlas.topics.length?id:0;
+};
 let lang=0, selected=fragment(), shown=[], current=0;
 try { lang=Number(localStorage.getItem('atlas-language')==='en'); } catch {}
 const tr=(zh,en)=>lang?en:zh;
@@ -34,12 +37,14 @@ function controls(){
   category.value=selected||'';
   $('nav').innerHTML=Array.from({length:atlas.topics.length+1},(_,i)=>
     '<a href="#'+(i?'s'+i:'all')+'" data-topic="'+i+'">'+(i?'<i>'+num(i)+'</i>':'<svg class="ic" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>')+
-    title(i)+(i>=11?'<small>'+tr('新增','NEW')+'</small>':'')+'</a>').join('');
+    title(i)+(i>=14?'<small>'+tr('新增','NEW')+'</small>':'')+'</a>').join('');
+  $('#timeline').setAttribute('aria-label',tr('动画进度','Animation progress'));
+  $('#timing').textContent=tr('拖动进度条逐步查看。时间仅表示演示进度。','Drag to inspect each step. Timing is illustrative.');
   $('#clear').textContent=tr('重置','Reset');
   $('#close').setAttribute('aria-label',tr('关闭','Close'));
   $('#prev span').textContent=tr('上一张','Previous');
   $('#next span').textContent=tr('下一张','Next');
-  $('footer').textContent=tr('聚合物结构图集 · 13 个主题 · 64 张图。示意图未按统一比例绘制，性质标签仅供检索。图中英文标注保留原样。','Polymer Atlas · 13 topics · 64 figures. Schematics use different scales. Property tags are for discovery, not measured data.');
+  $('footer').textContent=tr('聚合物结构图集 · '+atlas.topics.length+' 个主题 · '+catalog.length+' 张图。示意图未按统一比例绘制，性质标签仅供检索。图中英文标注保留原样。','Polymer Atlas · '+atlas.topics.length+' topics · '+catalog.length+' figures. Schematics use different scales. Property tags are for discovery, not measured data.');
 }
 function render(){
   for (const a of document.querySelectorAll('nav a')) {
@@ -49,7 +54,7 @@ function render(){
   for (const sel of [category,scale,prop]) sel.classList.toggle('active',!!sel.value);
   const words=search.value.trim().split(/\s+/).map(normalize);
   shown=catalog.filter((it,i)=>(!selected||it.topic===selected)&&(!scale.value||it.scale===scale.value)
-    &&it.prop.includes(prop.value)&&words.every(w=>/^#?\d{1,2}$/.test(w)?it.id===Number(w.replace('#','')):fields[i].includes(w)));
+    &&it.prop.includes(prop.value)&&words.every(w=>/^#?\d+$/.test(w)?it.id===Number(w.replace('#','')):fields[i].includes(w)));
   $('h1').textContent=title(selected);
   $('#count').textContent=shown.length+tr(' 张',shown.length===1?' figure':' figures');
   $('#clear').hidden=!(search.value||scale.value||prop.value||selected);
@@ -57,7 +62,7 @@ function render(){
     const dl=tr('下载','Download')+' '+it.name[lang]+' PNG';
     return `<article>
       <button class="open" data-index="${i}" aria-label="${tr('放大','View')} ${it.name[lang]}" aria-haspopup="dialog">
-        <span class="thumb"><img loading="${i<4?'eager':'lazy'}" src="previews/${it.id}.webp" alt="${it.name[lang]}"><span class="expand">${icon('zoom')}</span></span>
+        <span class="thumb">${it.motion?'<span class="motionTag">▶ '+tr("动画","Motion")+"</span>":""}<img loading="${i<4?'eager':'lazy'}" src="previews/${it.id}.webp" alt="${it.name[lang]}"><span class="expand">${icon('zoom')}</span></span>
         <span class="meta"><span class="kicker">${num(it.id)}　${title(it.topic)}</span>
         <b>${it.name[lang]}</b><small>${it.name[1-lang]}</small></span>
       </button>
@@ -81,11 +86,49 @@ function reset(){
   search.value=prop.value=scale.value='';
   selectTopic(0);
 }
+let frameId=0, elapsed=0;
+const duration=6200, slider=$('#timeline'), playButton=$('#play');
+function stopMotion(){
+  cancelAnimationFrame(frameId);
+  frameId=0;
+  playButton.textContent=elapsed>=duration?tr('重播','Replay'):tr('播放','Play');
+}
+function seek(ms){
+  elapsed=Math.min(duration,Math.max(0,ms));
+  const t=elapsed/duration,entry=shown[current];
+  $('#frame').innerHTML=atlasDrawing(entry.id,entry.name[1],t);
+  slider.value=Math.round(t*1000);
+  $('#pct').textContent=Math.round(t*100)+'%';
+  slider.setAttribute('aria-valuetext',$('#pct').textContent);
+  if(!frameId||elapsed===duration)stopMotion();
+}
+function playMotion(){
+  if(elapsed>=duration)seek(0);
+  playButton.textContent=tr('暂停','Pause');
+  const start=performance.now()-elapsed;
+  function tick(now){
+    if(now-start-elapsed>=32||now-start>=duration)seek(now-start);
+    if(elapsed<duration)frameId=requestAnimationFrame(tick);
+  }
+  frameId=requestAnimationFrame(tick);
+}
+playButton.onclick=()=>frameId?stopMotion():playMotion();
+slider.oninput=()=>{stopMotion();seek(Number(slider.value)*duration/1000)};
+dlg.addEventListener('close',stopMotion);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopMotion()});
 function display(index){
   current=(index+shown.length)%shown.length;
   const it=shown[current];
   const img=$('#full');
-  img.alt=it.name[lang];img.src=it.image;
+  stopMotion();
+  img.hidden=!!it.motion;
+  $('#motion').hidden=!it.motion;
+  if(it.motion){
+    seek(0);
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches)playMotion();
+  }else{
+    img.alt=it.name[lang];img.src=it.image;
+  }
   $('#position').textContent=(current+1)+' / '+shown.length;
   $('#topic').textContent=num(it.id)+'　'+title(it.topic);
   $('#name').textContent=it.name[lang];
@@ -94,7 +137,7 @@ function display(index){
   $('#keywords').innerHTML=[scales[it.scale][lang],...Array.from(it.prop,p=>props[p][lang])].map(label=>'<span>'+label+'</span>').join('');
   const file=(path,type)=>'<a download href="'+path+'">'+icon('down')+tr('下载 ','Download ')+type+'</a>';
   $('#files').innerHTML=file(it.image,'PNG')+(it.svg?file(it.svg,'SVG'):'');
-  const kind=it.svg?tr('结构图','Structural diagram'):it.id>=57&&it.id<=61?tr('几何模型','Geometric model'):tr('AI 概念示意图','AI-generated illustration');
+  const kind=it.motion?tr('动画 · 下载为静态图','Motion · still downloads'):it.svg?tr('结构图','Structural diagram'):it.id>=57&&it.id<=61?tr('几何模型','Geometric model'):tr('AI 概念示意图','AI-generated illustration');
   $('#provenance').textContent=it.size.join(' × ')+' px · '+kind;
   $('.step').hidden=shown.length===1;
   if(!dlg.open)dlg.showModal();
@@ -126,13 +169,14 @@ $('#next').onclick=()=>display(current+1);
 $('#close').onclick=()=>dlg.close();
 dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
 dlg.onkeydown=e=>{
+  if(e.target===$('#timeline'))return;
   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
     e.preventDefault();display(current+(e.key==='ArrowRight'?1:-1));
   }
 };
 let touch;
-$('#full').ontouchstart=e=>{touch=e.touches.length===1?e.touches[0]:null};
-$('#full').ontouchend=e=>{
+$('.picture').ontouchstart=e=>{touch=!e.target.closest('.player')&&e.touches.length===1?e.touches[0]:null};
+$('.picture').ontouchend=e=>{
   if(!touch||e.touches.length)return;
   const x=e.changedTouches[0].clientX-touch.clientX,y=e.changedTouches[0].clientY-touch.clientY;
   if(Math.abs(x)>60&&Math.abs(x)>Math.abs(y)*1.7)display(current+(x>0?-1:1));

@@ -51,6 +51,14 @@ const atlas = {
     [
       "嵌段共聚物自组装",
       "Block copolymer assembly"
+    ],
+    [
+      "分子链动力学",
+      "Polymer dynamics"
+    ],
+    [
+      "力学变形与失效",
+      "Deformation and failure"
     ]
   ],
   "items": [
@@ -1348,6 +1356,434 @@ const atlas = {
       "size": [
         1254,
         1254
+      ]
+    },
+    {
+      "id": 65,
+      "topic": 14,
+      "name": [
+        "链段运动",
+        "Segmental motion"
+      ],
+      "note": [
+        "橙色标出两个参考点。绿色链段在两点间局部重排，虚线表示示例构象。",
+        "The teal segment rearranges between orange reference points. Dashed lines mark alternative conformations."
+      ],
+      "scale": "c",
+      "prop": "mt",
+      "aliases": "local mobility 局部运动",
+      "image": "14_分子链动力学_Polymer_dynamics/65_链段运动_Segmental_motion.png",
+      "svg": "vectors/65_Segmental_motion.svg",
+      "size": [
+        2000,
+        1600
+      ],
+      "motion": true
+    },
+    {
+      "id": 66,
+      "topic": 14,
+      "name": [
+        "单键旋转",
+        "Bond rotation"
+      ],
+      "note": [
+        "沿单键观察，蓝色前端基团相对灰色后端基团旋转。橙色和绿色分别标记前后两个取代基。",
+        "In this Newman projection, the blue front group rotates relative to the gray rear group. Orange and teal mark one substituent on each side."
+      ],
+      "scale": "c",
+      "prop": "t",
+      "aliases": "torsion dihedral Newman 二面角 扭转 纽曼投影",
+      "image": "14_分子链动力学_Polymer_dynamics/66_单键旋转_Bond_rotation.png",
+      "svg": "vectors/66_Bond_rotation.svg",
+      "size": [
+        2000,
+        1600
+      ],
+      "motion": true
+    },
+    {
+      "id": 67,
+      "topic": 14,
+      "name": [
+        "Rouse 动力学",
+        "Rouse dynamics"
+      ],
+      "note": [
+        "以不同频率叠加几个余弦模式，示意无缠结链的集体运动。箭头提示长波模式的运动方向。",
+        "Cosine modes at different frequencies illustrate collective motion in an unentangled chain. Arrows follow the longest mode."
+      ],
+      "scale": "c",
+      "prop": "mt",
+      "aliases": "Rouse model 劳斯模型 松弛谱",
+      "image": "14_分子链动力学_Polymer_dynamics/67_Rouse 动力学_Rouse_dynamics.png",
+      "svg": "vectors/67_Rouse_dynamics.svg",
+      "size": [
+        2000,
+        1600
+      ],
+      "motion": true
+    },
+    {
+      "id": 68,
+      "topic": 14,
+      "name": [
+        "管道爬行",
+        "Reptation"
+      ],
+      "note": [
+        "橙色链端沿浅蓝色管道来回移动。管道表示周围链对横向运动的限制。",
+        "Orange chain ends retrace a confining tube. The tube represents restricted lateral motion due to surrounding chains."
+      ],
+      "scale": "n",
+      "prop": "m",
+      "aliases": "reptation tube model 蛇行 管模型 蠕动 缠结",
+      "image": "14_分子链动力学_Polymer_dynamics/68_管道爬行_Reptation.png",
+      "svg": "vectors/68_Reptation.svg",
+      "size": [
+        2000,
+        1600
+      ],
+      "motion": true
+    },
+    {
+      "id": 69,
+      "topic": 14,
+      "name": [
+        "分子链松弛",
+        "Chain relaxation"
+      ],
+      "note": [
+        "外力撤去后，伸展的链逐渐回缩。虚线保留初始构象，橙点标记链端。",
+        "After unloading, an extended chain relaxes toward a coil. Dashes retain its initial shape and orange dots mark the ends."
+      ],
+      "scale": "c",
+      "prop": "mt",
+      "aliases": "viscoelastic relaxation 回缩 粘弹性 黏弹性",
+      "image": "14_分子链动力学_Polymer_dynamics/69_分子链松弛_Chain_relaxation.png",
+      "svg": "vectors/69_Chain_relaxation.svg",
+      "size": [
+        2000,
+        1600
+      ],
+      "motion": true
+    },
+    {
+      "id": 70,
+      "topic": 14,
+      "name": [
+        "分子链解缠",
+        "Chain disentanglement"
+      ],
+      "note": [
+        "追踪橙色自由端从邻链旁抽回的过程。投影交叉处没有化学键。",
+        "Follow the orange free end as it retracts past the neighboring strand. Projected crossings have no chemical bond."
+      ],
+      "scale": "n",
+      "prop": "m",
+      "aliases": "entanglements disentangling 解缠结",
+      "image": "14_分子链动力学_Polymer_dynamics/70_分子链解缠_Chain_disentanglement.png",
+      "svg": "vectors/70_Chain_disentanglement.svg",
+      "size": [
+        2000,
+        1600
+      ],
+      "motion": true
+    },
+    {
+      "id": 71,
+      "topic": 14,
+      "name": [
+        "线团–球状转变",
+        "Coil–globule transition"
+      ],
+      "note": [
+        "以溶剂质量变差为例，展开的线团塌缩为紧密的球状构象。橙点标记链端。",
+        "An expanded coil collapses into a compact globule as solvent quality decreases. Orange dots mark the two ends."
+      ],
+      "scale": "c",
+      "prop": "st",
+      "aliases": "coil collapse poor solvent coil globule transition 线团塌缩 差溶剂",
+      "image": "14_分子链动力学_Polymer_dynamics/71_线团–球状转变_Coil_globule_transition.png",
+      "svg": "vectors/71_Coil_globule_transition.svg",
+      "size": [
+        2000,
+        1600
+      ],
+      "motion": true
+    },
+    {
+      "id": 72,
+      "topic": 14,
+      "name": [
+        "分子链拉伸与回复",
+        "Chain stretching and recovery"
+      ],
+      "note": [
+        "一个周期包含拉伸和卸载回缩。虚线标记初始轮廓，橙点为两端。",
+        "A chain stretches and recoils during a loading cycle. The initial contour is dashed and the ends are orange."
+      ],
+      "scale": "c",
+      "prop": "m",
+      "aliases": "elasticity 回弹 伸展",
+      "image": "14_分子链动力学_Polymer_dynamics/72_分子链拉伸与回复_Chain_stretching_and_recovery.png",
+      "svg": "vectors/72_Chain_stretching_and_recovery.svg",
+      "size": [
+        2000,
+        1600
+      ],
+      "motion": true
+    },
+    {
+      "id": 73,
+      "topic": 15,
+      "name": [
+        "分子链取向",
+        "Chain alignment"
+      ],
+      "note": [
+        "沿竖直方向拉伸时，链段逐渐沿受力方向取向。颜色用于追踪不同分子链。",
+        "Under vertical tension, segments become oriented along the loading direction. Color distinguishes chains."
+      ],
+      "scale": "n",
+      "prop": "mo",
+      "aliases": "orientation tensile stretching 取向 拉伸",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/73_分子链取向_Chain_alignment.png",
+      "svg": "vectors/73_Chain_alignment.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 74,
+      "topic": 15,
+      "name": [
+        "应变诱导结晶",
+        "Strain-induced crystallization"
+      ],
+      "note": [
+        "可结晶的链先沿拉伸方向排列，随后部分链段有序堆积。绿色区域标出晶区。",
+        "In a crystallizable material, chains orient under tension and some segments pack into ordered domains, highlighted in teal."
+      ],
+      "scale": "n",
+      "prop": "mt",
+      "aliases": "SIC strain crystallization 拉伸诱导结晶",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/74_应变诱导结晶_Strain_induced_crystallization.png",
+      "svg": "vectors/74_Strain_induced_crystallization.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 75,
+      "topic": 15,
+      "name": [
+        "受力断链",
+        "Chain scission"
+      ],
+      "note": [
+        "链被拉直后，受力键断裂并形成两个新链端。橙色标出断裂位置。",
+        "Tension straightens a strand before a stressed bond breaks and leaves two new ends. Orange marks the rupture site."
+      ],
+      "scale": "c",
+      "prop": "m",
+      "aliases": "mechanochemical cleavage rupture 机械断裂 断键",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/75_受力断链_Chain_scission.png",
+      "svg": "vectors/75_Chain_scission.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 76,
+      "topic": 15,
+      "name": [
+        "分子链拔出",
+        "Chain pullout"
+      ],
+      "note": [
+        "蓝链从绿色邻链形成的约束区逐步抽出，全程保持主链连续。",
+        "The blue strand slides out of the region constrained by teal neighbors while its backbone stays intact."
+      ],
+      "scale": "n",
+      "prop": "m",
+      "aliases": "pull-out extraction 抽拔 拔出",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/76_分子链拔出_Chain_pullout.png",
+      "svg": "vectors/76_Chain_pullout.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 77,
+      "topic": 15,
+      "name": [
+        "银纹形成",
+        "Crazing"
+      ],
+      "note": [
+        "受拉材料出现微孔，孔间保留跨接两侧的细纤维。细纤维可继续传递载荷。",
+        "Voids open under tension. Fibrils spanning the craze still transfer load across it."
+      ],
+      "scale": "x",
+      "prop": "mo",
+      "aliases": "craze fibrillation 微纤化 银纹化",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/77_银纹形成_Crazing.png",
+      "svg": "vectors/77_Crazing.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 78,
+      "topic": 15,
+      "name": [
+        "剪切带形成",
+        "Shear banding"
+      ],
+      "note": [
+        "局部剪切集中于斜带内。蓝色标记线在剪切带两侧发生相对错移。",
+        "Shear localizes along an inclined band. The blue marker lines show relative displacement across it."
+      ],
+      "scale": "x",
+      "prop": "m",
+      "aliases": "shear localization 剪切屈服",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/78_剪切带形成_Shear_banding.png",
+      "svg": "vectors/78_Shear_banding.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 79,
+      "topic": 15,
+      "name": [
+        "空穴形成",
+        "Cavitation"
+      ],
+      "note": [
+        "拉伸产生的局部静水拉应力可使空穴成核并长大。白色区域为空穴。",
+        "Hydrostatic tension can nucleate and enlarge internal cavities, shown in white."
+      ],
+      "scale": "x",
+      "prop": "m",
+      "aliases": "void growth 空化 微孔",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/79_空穴形成_Cavitation.png",
+      "svg": "vectors/79_Cavitation.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 80,
+      "topic": 15,
+      "name": [
+        "裂纹扩展",
+        "Crack propagation"
+      ],
+      "note": [
+        "裂纹从左侧缺口向右延伸。橙点追踪裂尖，白色区域为已张开的裂纹。",
+        "A notch advances from the left edge. The orange dot tracks the crack tip and white shows the opening."
+      ],
+      "scale": "x",
+      "prop": "m",
+      "aliases": "crack growth fracture 裂纹生长",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/80_裂纹扩展_Crack_propagation.png",
+      "svg": "vectors/80_Crack_propagation.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 81,
+      "topic": 15,
+      "name": [
+        "裂纹桥联",
+        "Crack bridging"
+      ],
+      "note": [
+        "裂尖向前移动后，部分纤维仍连接裂纹的两个表面，在裂尖后方承载。",
+        "As the tip advances, intact ligaments span the crack faces and carry load behind the tip."
+      ],
+      "scale": "x",
+      "prop": "m",
+      "aliases": "bridging toughening 增韧 裂纹桥接",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/81_裂纹桥联_Crack_bridging.png",
+      "svg": "vectors/81_Crack_bridging.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 82,
+      "topic": 15,
+      "name": [
+        "裂纹偏转",
+        "Crack deflection"
+      ],
+      "note": [
+        "裂尖接近第二相颗粒时改变方向。虚线标示未经偏转的参照路径。",
+        "The crack turns around a second-phase particle. The dashed line marks the undeflected reference path."
+      ],
+      "scale": "x",
+      "prop": "m",
+      "aliases": "filler toughening 裂纹转向",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/82_裂纹偏转_Crack_deflection.png",
+      "svg": "vectors/82_Crack_deflection.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 83,
+      "topic": 15,
+      "name": [
+        "牺牲键断裂",
+        "Sacrificial bond breaking"
+      ],
+      "note": [
+        "可解离的橙色连接先断开，释放折叠链段的隐藏长度，蓝色主链保持连续。",
+        "Orange sacrificial contacts rupture to release hidden contour length while the blue backbone remains continuous."
+      ],
+      "scale": "n",
+      "prop": "m",
+      "aliases": "energy dissipation hidden length 耗能 牺牲键",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/83_牺牲键断裂_Sacrificial_bond_breaking.png",
+      "svg": "vectors/83_Sacrificial_bond_breaking.svg",
+      "size": [
+        2000,
+        1600
+      ]
+    },
+    {
+      "id": 84,
+      "topic": 15,
+      "name": [
+        "自修复",
+        "Self-healing"
+      ],
+      "note": [
+        "切面重新接触后，可逆连接在界面重建。图中只示意一种修复机理，未指定强度恢复比例。",
+        "When the cut faces meet again, reversible bonds reform across the interface. This example implies no particular strength recovery."
+      ],
+      "scale": "n",
+      "prop": "m",
+      "aliases": "dynamic bonds reversible bonds 愈合 动态键",
+      "image": "15_力学变形与失效_Mechanical_deformation_and_failure/84_自修复_Self_healing.png",
+      "svg": "vectors/84_Self_healing.svg",
+      "size": [
+        2000,
+        1600
       ]
     }
   ]

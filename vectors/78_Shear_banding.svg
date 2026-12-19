@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1600" viewBox="0 0 1000 800" role="img" aria-label="Shear banding">
+<rect x="0" y="0" width="1000" height="800" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<g transform="translate(176 311)" opacity="1">
+<rect x="-139" y="-222" width="278" height="444" rx="28" fill="#f2f6fc" stroke="none" stroke-width="0"/>
+<text x="0" y="-244" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#506887">01</text>
+<polyline points="-106,-139 106,-139 106,-106 -106,106" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#ccdef5"/>
+<polyline points="-106,106 106,-106 106,139 -106,139" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#ccdef5"/>
+<polyline points="-84,-136 -84,84" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-84,84 -84,136" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-42,-136 -42,42" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-42,42 -42,136" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="0,-136 0,0" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="0,0 0,136" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="42,-136 42,-42" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="42,-42 42,136" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="84,-136 84,-84" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="84,-84 84,136" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="0" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#112951">Uniform</text>
+<polyline points="145,0 170.1,0" stroke="#df7417" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="180,0 162.8,8.5 162.8,-8.5" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#df7417"/>
+</g>
+<g transform="translate(500 311)" opacity="1">
+<rect x="-139" y="-222" width="278" height="444" rx="28" fill="#f2f6fc" stroke="none" stroke-width="0"/>
+<text x="0" y="-244" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#506887">02</text>
+<polyline points="-98,-147 114,-147 114,-114 -98,98" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#ccdef5"/>
+<polyline points="-114,114 98,-98 98,147 -114,147" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#ccdef5"/>
+<polyline points="-76,-144 -76,62" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-92,106 -92,144" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-76,62 -92,106" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-34,-144 -34,20" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-50,64 -50,144" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-34,20 -50,64" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="8,-144 8,-22" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-8,22 -8,144" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="8,-22 -8,22" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="50,-144 50,-64" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="34,-20 34,144" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="50,-64 34,-20" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="92,-144 92,-106" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="76,-62 76,144" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="92,-106 76,-62" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-101,101 101,-101" stroke="#00877d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 8"/>
+<polyline points="-63,19 16.4,-60.4" stroke="#df7417" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="26,-70 17.6,-45 1,-61.6" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#df7417"/>
+<polyline points="64,-20 -15.4,59.4" stroke="#df7417" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-25,69 -16.6,44 0,60.6" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#df7417"/>
+<text x="0" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#112951">Localization</text>
+<polyline points="145,0 170.1,0" stroke="#df7417" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="180,0 162.8,8.5 162.8,-8.5" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#df7417"/>
+</g>
+<g transform="translate(824 311)" opacity="1">
+<rect x="-139" y="-222" width="278" height="444" rx="28" fill="#f2f6fc" stroke="none" stroke-width="0"/>
+<text x="0" y="-244" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#506887">03</text>
+<polyline points="-87,-158 125,-158 125,-125 -87,87" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#ccdef5"/>
+<polyline points="-125,125 87,-87 87,158 -125,158" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#ccdef5"/>
+<polyline points="-65,-155 -65,51" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-103,117 -103,155" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-65,51 -103,117" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-23,-155 -23,9" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-61,75 -61,155" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-23,9 -61,75" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="19,-155 19,-33" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-19,33 -19,155" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="19,-33 -19,33" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="61,-155 61,-75" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="23,-9 23,155" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="61,-75 23,-9" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="103,-155 103,-117" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="65,-51 65,155" stroke="#155ac9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="103,-117 65,-51" stroke="#00877d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-101,101 101,-101" stroke="#00877d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 8"/>
+<polyline points="-63,19 16.4,-60.4" stroke="#df7417" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="26,-70 17.6,-45 1,-61.6" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#df7417"/>
+<polyline points="64,-20 -15.4,59.4" stroke="#df7417" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="-25,69 -16.6,44 0,60.6" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#df7417"/>
+<text x="0" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#112951">Shear offset</text>
+</g>
+<text x="500" y="742.3" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="50" fill="#112951">Shear banding</text>
+</svg>

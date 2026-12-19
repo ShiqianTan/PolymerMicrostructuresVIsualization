@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>聚合物结构图集 · Polymer Atlas</title>
-  <meta name="description" content="Explore 64 bilingual polymer illustrations across 13 topics, from stereochemistry to self-assembly. 聚合物结构图集，提供中英文检索与原图下载。">
+  <meta name="description" content="Explore 84 bilingual polymer illustrations across 15 topics, from stereochemistry to self-assembly. 聚合物结构图集，提供中英文检索与原图下载。">
   <link rel="stylesheet" href="atlas.css">
   <script defer src="catalog.js"></script>
+  <script defer src="motion.js"></script>
   <script defer src="gallery.js"></script>
 </head>
 <body>
@@ -50,7 +51,18 @@
 </div>
 <dialog aria-labelledby="name">
  <div class="modal">
-  <div class="picture"><img id="full" alt=""></div>
+  <div class="picture">
+    <img id="full" alt="">
+    <div id="motion" hidden>
+      <div id="frame"></div>
+      <div class="player">
+        <button id="play" type="button"></button>
+        <input id="timeline" type="range" min="0" max="1000" step="1" value="0">
+        <span id="pct"></span>
+      </div>
+      <small id="timing"></small>
+    </div>
+  </div>
   <div class="info">
    <div class="row"><span class="label" id="position"></span><button id="close"><svg class="ic"><use href="#cross"/></svg></button></div>
    <div id="topic"></div><h2 id="name"></h2><div id="other"></div>
