@@ -1,5 +1,7 @@
 # PolymerMicrostructuresVIsualization
 
+**[Browse the atlas online · 在线浏览聚合物结构图集](https://shiqiantan.github.io/PolymerMicrostructuresVIsualization/)**
+
 A visual atlas of polymer microstructures with 40 PNG illustrations across 10 topics. The figures range from single-chain conformations to the connected pathways that carry ions through a material.
 
 聚合物结构图集收录 40 张 PNG 示意图，分为 10 个主题。点击下方图片查看原图，或下载仓库后在浏览器中打开 [index.html](index.html) 离线浏览。
